@@ -1,7 +1,4 @@
  # Hi there👋, I’m Yixin YU
-A student with background in both social science and engineering.
-
-Hoping to travel around the world 🌏
 
 ### 🐟 About me
 - 🎓 I have graduated from [HUST](https://www.hust.edu.cn/) with a **BA** degree of **Communication** and a **BEng** degree of **Computer Science**.
@@ -9,6 +6,7 @@ Hoping to travel around the world 🌏
 - 💻 My research interests lie in **Human-Centered AI**, **HCI** and **Computational Comm**. 
 - 📧 Reach me through <yiixin_yu@outlook.com>.
 
+Hoping to travel around the world 🌏
 
 ### 🔨 Languages and Tools
  ![Python](https://img.shields.io/badge/python-3670A0?style=flat-square&logo=python&logoColor=ffdd54)
